@@ -1,0 +1,9 @@
+litestar[standard]>=2.25,<3
+uvicorn[standard]>=0.30
+paddlepaddle>=3.2.2   # Linux ARM64 (Docker on Apple Silicon) tops out at 3.2.2
+paddleocr>=3.7
+pillow>=11
+pillow-heif>=1.0
+pypdfium2>=4.30
+numpy>=1.26
+
